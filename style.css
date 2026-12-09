@@ -1,0 +1,17 @@
+/* Página */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Botões */
+button {
+    font-size: 16px;
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #f7df1e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
